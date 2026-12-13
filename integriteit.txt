@@ -27,19 +27,19 @@
 # controle die in de app zelf draait. Daarin staan de originelen (dat zijn de
 # bytes die fetch() teruggeeft) en de .br/.gz apart onder "varianten".
 #
-# appHash    22363820bbc82857b3ca4a1cfb0fccbce346ed290f8d7781cab563084238e450
-# appBuildId 20261018T1540Z-22363820
+# appHash    b0782ab9c22179d11e59e2ab134b69270a2403bb877c313010025e0f3393b78f
+# appBuildId 20261213T1940Z-b0782ab9
 # buildId    20260827T2201Z-420e4f95
-# opgesteld  2026-10-18T15:40:39Z
+# opgesteld  2026-12-13T19:40:02Z
 # bestanden  138
-# bytes      5341214
+# bytes      5354087
 # site       https://www.tijdafstand.nl
 # generator  tools/integriteit.py
 #
 # sha256                                                              bytes  pad
-8243237a0bb4270a3ff75c6984da7bec9af3ac5fad54645937c932e9fb995c38     126924  assets/css/app.css
-87f34046369416cad3a710975e200c462be085e03f31872427d176a20650a4c5      27879  assets/css/app.css.br
-0d557bab507d9620436058c11532bc0d2964b35e185f4847a4b4565131c7b89a      32354  assets/css/app.css.gz
+8530f44b3ed0bbb3ff953628cef95146ef5681a2c1f16dd3a717b30d57224e8a     131882  assets/css/app.css
+c220d377c7a7814b394b7c4734a25e808aa296a734ff8285b5b1f6ba234251fb      28761  assets/css/app.css.br
+bd50d5989ce2df939fbd682857f32ea88ab400730ee110795b49fe82aa80b271      33444  assets/css/app.css.gz
 6127975ad416c96a61f8e14a345eba6ca923c27af3991f54a849f476fb6e49bf      20654  assets/js/akkoord.js
 deec906e2ceb2299e91f64b63d456bee69d94a536617ef594c29d037e4d9bbd4       7497  assets/js/akkoord.js.br
 078b42ad057a5724ea8e90889110ce8559f8ffea302f2c32bb0b04010430f178       8148  assets/js/akkoord.js.gz
@@ -109,9 +109,9 @@ a7330582d68bba160a5ca5a6688d87221fc124a063b4f3d41e62875f71cd90e5       7626  ass
 295164786ab38b9725440dc8bbe3f431f6047534d938cb9d05efb80dd6adcb14       7712  assets/js/toegang.js
 6103333c315d30a4bd8d296a3c723329bea17bf3a79926ef4150c09f6c7b1c0e       2915  assets/js/toegang.js.br
 fef58dcb5e8658853f47c3655b81cf0a1d03ced5f9e37dda45740cb010444bb6       3223  assets/js/toegang.js.gz
-91977e1e88c0b8be18e0b3bbadb7ef97bfc7793c523750c997f04bf5a2536e67     251840  assets/js/ui.js
-3370b1aa3a9bc39ff798058a45081780c13e2669e5189fb748ce402936220d87      62271  assets/js/ui.js.br
-efd9daa6f52f4c47921bd51cb49bf363262573a1c479d6500483b48faa850528      73420  assets/js/ui.js.gz
+a6fd39ea13c05c8e713e7585631a4614984962cc0b2839bed277c42f16b14f49     256067  assets/js/ui.js
+2012c9faa3fbdfe6159f44408de94e949e20e7f2605331f571915e9507f3ebc3      62981  assets/js/ui.js.br
+3aa617d6418917a570f3dbe218921c975fb823a506a6aa7ab2a33e9d654cb3b9      74444  assets/js/ui.js.gz
 df64e150f4ec2492b68a333929aed2aef596c0a8fa695c3720d90a26a3885d75      21974  assets/js/vertraging.js
 77197f6bc439d6988968ece1ee6ecf7a044ef211f501757cb0dc66028884f09b       7278  assets/js/vertraging.js.br
 75b2f1b49c94a689495472488491fe405901acdd456854cfca20c310b7fd21a7       7871  assets/js/vertraging.js.gz
@@ -169,9 +169,9 @@ cfa65770aba55d3a7cbaf752ed35133ac34fa6eba524711bdc32b48cccb7c8df        126  gly
 f7db6aff7526e8eebf008ef6e1e851bb4c6448457862d39cd3f59cedd2297eaa       4636  index.html
 aa1f446b970996c1790a721db4d88e7b0bf0785df9956e2688dcb455d519a5ac       1954  index.html.br
 98142cd4d6bd7d81ac907bad2f38a527f3b0c431f94f66f17037c07cef32eb19       2233  index.html.gz
-ab7848d039d08766bcf0eee4fcfd104b887341eb2f8cf2780b2256ce172c3830      59703  instellingen.json
-f961c6f220e371c5ca3e55e347baa27bc5e3e384653694b08c8b271393a7854e      18061  instellingen.json.br
-7bf173d92d02fa04228f15b0f922d8b42fda78288ab641235735634640f5f814      19946  instellingen.json.gz
+ca4301f70ef2a6fecc1697714c11925aec3fb0bd62787db003e7f05be896c749      59665  instellingen.json
+1422a7cfe80a54a25f692a7b1f7847610a7f5eb78e9d6cbe9dac543c2d3332a0      18076  instellingen.json.br
+1fe35a68638bf7f3d785bb0adf861154a7763e5642d39da4b50e2c51aaeedf3c      19951  instellingen.json.gz
 636649ff01cf4009eddd77fc74c83b8eabf8673c1d648f2db12c8e7426b47b24       4907  sw.js
 e3f77dc935dcbcbba78c8fbf531c8774303c521b8e8901b5f1fb984cd36e0164       2088  sw.js.br
 6fc06f4b9c863217f2120548a259603efa52edab62dc3a73abbda33b71030bdd       2262  sw.js.gz
