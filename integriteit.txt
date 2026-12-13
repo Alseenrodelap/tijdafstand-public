@@ -27,12 +27,12 @@
 # controle die in de app zelf draait. Daarin staan de originelen (dat zijn de
 # bytes die fetch() teruggeeft) en de .br/.gz apart onder "varianten".
 #
-# appHash    b0782ab9c22179d11e59e2ab134b69270a2403bb877c313010025e0f3393b78f
-# appBuildId 20261213T1940Z-b0782ab9
+# appHash    6f978f51f509eaf732ac9f038af6e1a10120177971fcf96fac2c42130813253b
+# appBuildId 20261213T1943Z-6f978f51
 # buildId    20260827T2201Z-420e4f95
-# opgesteld  2026-12-13T19:40:02Z
+# opgesteld  2026-12-13T19:43:16Z
 # bestanden  138
-# bytes      5354087
+# bytes      5354992
 # site       https://www.tijdafstand.nl
 # generator  tools/integriteit.py
 #
@@ -43,9 +43,9 @@ bd50d5989ce2df939fbd682857f32ea88ab400730ee110795b49fe82aa80b271      33444  ass
 6127975ad416c96a61f8e14a345eba6ca923c27af3991f54a849f476fb6e49bf      20654  assets/js/akkoord.js
 deec906e2ceb2299e91f64b63d456bee69d94a536617ef594c29d037e4d9bbd4       7497  assets/js/akkoord.js.br
 078b42ad057a5724ea8e90889110ce8559f8ffea302f2c32bb0b04010430f178       8148  assets/js/akkoord.js.gz
-651263c2bd420a03747206cbd3e9b7ba84c753af0c6b45abbd0aa09d272161fb     247796  assets/js/app.js
-9c40d78aae8f8c260b9ff8c9ffbc8c583b9e960a85849aa8e04e71a78a003bea      63681  assets/js/app.js.br
-9782152da9e8806b7bc9eefe86c7b69f4cf3efd6a9bd56ff2684c460d5002bf4      75771  assets/js/app.js.gz
+d016f7efbd05d8e97ef56c937a6443414c52cd7a9e1217ace9e51d4584086fc8     247830  assets/js/app.js
+063cdd4b78b6a5be4dcee42797780455de6d7bcc3b4f27357c2d8f28d36bd056      63695  assets/js/app.js.br
+48e88a99ff8936b705892209ad2c3fab36872e4aed1658aef4f6d8c5a4be17a0      75786  assets/js/app.js.gz
 66dcf534e5b3f1cf7b1d8eea1ac6714e9c80a2124fb37f887f74ae613f5e9334       3977  assets/js/bezoek.js
 71ffefb7a59081bb13c4108e7260613dd8c66be8dc2e9e3f5070addab81ef94d       1805  assets/js/bezoek.js.br
 be5334fb310144f6296057d1c2f572840cc97d4632a85abd879adcb7653f19ba       1927  assets/js/bezoek.js.gz
@@ -67,9 +67,9 @@ a86ebf366b3fc79625c8dc3fe267516b936fef6cc7ad97e1589010bdc273ffee      13237  ass
 603b080f2c0cfd2ce6b6f76be3e13730452b7768a032f2e46eb71defbb7101f4       9415  assets/js/grid.js
 b0ffec309a65cf0a58e588f0237f4c53d62a90731621cd1ab83854d085bae11b       3257  assets/js/grid.js.br
 cd4177b41896e9a3b0a4c27ccbe428581be9bdacd4b300e5e32089d53c4f753d       3522  assets/js/grid.js.gz
-86c66f1cf300e013bb03007e5c0ff89e75f9b74a2cc67494520dfc5844527687      36378  assets/js/integriteit.js
-1a4e58cb3c96f0ef38f5984059e8bc108f09dc56666b907cf7c01b3ed6a692fb      11274  assets/js/integriteit.js.br
-c4f0f0d5911915dbacbc508b1277fbffc354ef1cad25c8c5630e3c4568519e8c      12364  assets/js/integriteit.js.gz
+318511d92299e0ee3d484e6556eebb620de22eed0cc0775cd2315d9bfbb46aa9      36714  assets/js/integriteit.js
+3d6f83f3f034a104bc178ceeb80284b7a001d5a6868f4bfa4908fcbe001c5dab      11407  assets/js/integriteit.js.br
+e02798041fcac19b6bbeb9d3900a58c7fe1e66be78bb5dc2652ac45e6d37f959      12496  assets/js/integriteit.js.gz
 51ffad9a7377b18b7da90fb51d97818616af7e9d0bd87fb2d2e9500cecba1bc1      35904  assets/js/isochrone.js
 72b557135c78307d05b23a7090b657a8d6de3350aa86605197a75a9d7b23f6cc      10464  assets/js/isochrone.js.br
 a62a41593621954050bdcf243445563a744addc4da8442eb1b661aed039f46d0      11440  assets/js/isochrone.js.gz
@@ -166,9 +166,9 @@ b2159c2a0f8726a90509dfe1e54e041660a2977254481026e440ba9603f19883        170  gly
 7eb6fb16796cd178c4c10de853294c152cd339acec3c33a2094e851af43bcc6a        128  glyphs/Noto Sans Regular/8704-8959.pbf.br
 cfa65770aba55d3a7cbaf752ed35133ac34fa6eba524711bdc32b48cccb7c8df        126  glyphs/Noto Sans Regular/8704-8959.pbf.gz
 8cb8b4c5f441dddbdf99baf51eb3458ab4e04579b9a2af80f099aec33630c06e       5117  glyphs/index.json
-f7db6aff7526e8eebf008ef6e1e851bb4c6448457862d39cd3f59cedd2297eaa       4636  index.html
-aa1f446b970996c1790a721db4d88e7b0bf0785df9956e2688dcb455d519a5ac       1954  index.html.br
-98142cd4d6bd7d81ac907bad2f38a527f3b0c431f94f66f17037c07cef32eb19       2233  index.html.gz
+07d8f11f6b77b0bffe3909632b2dca4c4e501fe1b1f9fe1124159a0c9b4b807d       4764  index.html
+0041911becb838cf44e63d76fce49050e9e80b84ccdb3286a78c4aac79750e66       2012  index.html.br
+54617b205b2d14562c0c89167d03048717685c7e22a7975f517fb6cb4c0d4393       2288  index.html.gz
 ca4301f70ef2a6fecc1697714c11925aec3fb0bd62787db003e7f05be896c749      59665  instellingen.json
 1422a7cfe80a54a25f692a7b1f7847610a7f5eb78e9d6cbe9dac543c2d3332a0      18076  instellingen.json.br
 1fe35a68638bf7f3d785bb0adf861154a7763e5642d39da4b50e2c51aaeedf3c      19951  instellingen.json.gz
