@@ -28,4 +28,4 @@ zichtbaar maken voor iedereen die kijkt — en dat is precies waar zo'n lijst vo
 is. De volledige afweging staat in `docs/DREIGINGSMODEL.md`.
 
 ---
-build `20260827T2201Z-420e4f95` · appHash `79ba6955420f44e3e99af872f83be3a93f92adc140a8838b59ecb9c1bc2e0d50`
+build `20260827T2201Z-420e4f95` · appHash `f1cd27515b8de698e008c0f0894de2ce5d55c5e5f5177b92af07fd42d3942f48`
