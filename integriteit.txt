@@ -27,25 +27,25 @@
 # controle die in de app zelf draait. Daarin staan de originelen (dat zijn de
 # bytes die fetch() teruggeeft) en de .br/.gz apart onder "varianten".
 #
-# appHash    28efa917f6355009b3df8947ef17d3684450047ec26f2b54597116527d58071b
-# appBuildId 20261214T1440Z-28efa917
+# appHash    a00500a2fdf9488414968d01363afd975c8b091445af417f5d88249f9988bf27
+# appBuildId 20261214T1443Z-a00500a2
 # buildId    20260827T2201Z-420e4f95
-# opgesteld  2026-12-14T14:40:16Z
+# opgesteld  2026-12-14T14:43:30Z
 # bestanden  147
-# bytes      5364404
+# bytes      5364806
 # site       https://www.tijdafstand.nl
 # generator  tools/integriteit.py
 #
 # sha256                                                              bytes  pad
-2c0e918d38fcdb9ec9e9fbff19ac1e2eb3f70fd48dc6f999b4029fe6d2afb4af     142149  assets/css/app.css
-21bc470369e6e22618934095be2568c4014b9f04fd72d73b17a72756d441a9b5      30269  assets/css/app.css.br
-a4f13ea58c7e5de8051d8f67cf7bb6ad6037902f16c8e596b05d2c5dbd1f0f13      35402  assets/css/app.css.gz
+8db0ccb79d3ff09cb8b05c95c12f8ee27df5123cc23d3061ddaae48b1814a4c1     142207  assets/css/app.css
+ed8f00a2fdd19ed3e6113a0926f8f2d3d4726496f356202b4aa375786b3d6e12      30288  assets/css/app.css.br
+927692a545c4eadd83590bd67ce44224ef6efd50b1af8d29a876c806270e878c      35412  assets/css/app.css.gz
 479f832e965026fc0aa1cdc496b7e98f708daff6d3935c841c65fcc6cd7bd3e5      23218  assets/js/akkoord.js
 808444589eb05cefa80f4b6d0742f3006fae141bfb8e9f8900e1b2b21f125635       8374  assets/js/akkoord.js.br
 cefdde37983dd72b9c87567673aeeaeb4f02ac28e10be3ad8d386a380cfd839a       9144  assets/js/akkoord.js.gz
-ef1409e7122c9b7f0613d136b6b04d8b1e260f73c933e2e1156843422be75a3b     249013  assets/js/app.js
-0fa7523c8f897b494e24784d0e87ac0c7075d3560211736c33a16bdba29f77bb      63853  assets/js/app.js.br
-05fb0170a61da1f2a4404567dd72e8bb455891edddab5e10075209fb12681263      75941  assets/js/app.js.gz
+eab6667eb88b252838a77660e15702b382f70e2dd3e91331159b94bb134f28b7     249013  assets/js/app.js
+37f62d7f6b55a30422bb606beac02011ec55aedb353b3d5b57262a72d4925f04      63962  assets/js/app.js.br
+a3bc1355ac46c674a5cccfa4d937b6b90286958cf85d8afc201cd5ddfea564d3      75939  assets/js/app.js.gz
 66dcf534e5b3f1cf7b1d8eea1ac6714e9c80a2124fb37f887f74ae613f5e9334       3977  assets/js/bezoek.js
 71ffefb7a59081bb13c4108e7260613dd8c66be8dc2e9e3f5070addab81ef94d       1805  assets/js/bezoek.js.br
 be5334fb310144f6296057d1c2f572840cc97d4632a85abd879adcb7653f19ba       1927  assets/js/bezoek.js.gz
@@ -55,9 +55,9 @@ b2bcb1d59f99d3bf85dba562b320e1f63d3f8c9e665568cc19a2ccc9f4fff029      23502  ass
 dc032c12f86b1ad6326070c1592f7b3f54e8a72c7bc3086e436e91e1d2a58444       6516  assets/js/deel.js
 96918e0508438a483aa119640af17e8e8855781fd211a588478f2ac86b617272       2701  assets/js/deel.js.br
 0ec659b13ab39fc9dab7b0ecb4d427b5778a36d7228c46bd975ea1ceb3b65603       2912  assets/js/deel.js.gz
-50f3a5559f8c0a30d4465ce5bbc7cbe750ebd63f7d68af84f9912a1514bb1272     170405  assets/js/engine.js
-809833f0b4007923b695e003fd6962430afc93127146ac2c86b9bdbfae615084      46963  assets/js/engine.js.br
-80f61b91452b0cdd912db2841c3b9a3e198b790b6030f2b359029395b11e83e0      54625  assets/js/engine.js.gz
+ef568757492a20f824ea315921538bdf9d5a3f9f1866f5e962c574ba86171975     170405  assets/js/engine.js
+95bbd3fcd6059e1377a4a98f43c22f9b4561e84f7de1faea34bdcf4a936cb225      46885  assets/js/engine.js.br
+797cc4f502f5d29b3c05345b1cac0db090c53c8363f2149111fbba015e5699a3      54625  assets/js/engine.js.gz
 d8974abcfbe4372b8b4941aa43407a4fac4e5fbc8912edfeed3cbf31efee5419      17210  assets/js/format.js
 268b2497237d5603e793ef2e89736cdf55905fb71521a5460ae4aa9ecd0bd37b       5110  assets/js/format.js.br
 fe7666ff178b6ebe734f4abef6df0600828735f863b29b3fb6eea8cdc726325d       5601  assets/js/format.js.gz
@@ -76,15 +76,15 @@ a62a41593621954050bdcf243445563a744addc4da8442eb1b661aed039f46d0      11440  ass
 391c11e101db5d13919307d6c6af8b55354047319b169386d6b39b812029a8e8      84738  assets/js/live.js
 736570f2db01bc8d4e631da294d76c16ae5e34a7106cbeb4c060d6867915a1b0      23081  assets/js/live.js.br
 53dba6e0ec5bddf3ee9e4beca39cf2143e43e7c973f303cd2d3732f94f735da8      25765  assets/js/live.js.gz
-268ca1c0ef917c3a17d8b48bea3589e698305b995bf63787de31ab55eab46b2d     297702  assets/js/map.js
-4a66f4d3e056d41c58467ef344821fa76ec1cb01546890482cf2aec73a58255b      74896  assets/js/map.js.br
-b995c76a2959394ff9419aeb614c7c84085734ce530e5faeee690d0924bfc2df      89144  assets/js/map.js.gz
-30a6f97ae9f96ed69d859b893e68a27118e679a15e1d55fc395bafd3e290f99a      18071  assets/js/markeringen.js
-15ed45b5f8963ff1cee6c2c7b4118fcdb6daf36564732b3546bef1f0cbe97216       5506  assets/js/markeringen.js.br
-c67850dedc49986cb82a4e5a9e6c69af25a3317e5afdadcf0d0880dcb1f594a7       6021  assets/js/markeringen.js.gz
-3e1e79cd848599d8d0a52fe1b72849fb11e9eb516f00299b0c31d09b4ec52c4a      37954  assets/js/noodkaart.js
-a1274f0c4d04d76c14735c07ca098337f3fb1c9fa42c684718101b953512914d      11005  assets/js/noodkaart.js.br
-8e423d7ff9734545143af205b2c3dea195aa8cbe1c87f6d90ec86e5fc375ae92      12166  assets/js/noodkaart.js.gz
+b8a6e403440a698591d6ac98513785d6b8b4e2d94da1f995163530470f79919b     297702  assets/js/map.js
+72e62e577767fba73d6cf3eee0f3d5cd7eb95eae6f4ce781e4848b25b9bfa3ef      74909  assets/js/map.js.br
+37e1a34dfa9886df3b95e8985f1b3d2e59f6d053924312c5c1e94f1d97f7b264      89144  assets/js/map.js.gz
+d609290e3d5fbd4ba8a80b464ea53f30584f69adaf27c86782f90c1ae438e7e7      18162  assets/js/markeringen.js
+178e924a5bfcde8899328c3c555a83e09a5311511dd7c642fa4df7ab7cac522a       5530  assets/js/markeringen.js.br
+57885eda515a4a05fe7fe7a2e9977527c6b39241826918143d9247c909529813       6068  assets/js/markeringen.js.gz
+80baec9fb18f18ab97aecf26582be9f17edc3973336a2ada4d2ed6dfab22c07a      37954  assets/js/noodkaart.js
+2aa765eb1d1c55ff783529a78cdb3613ac01fa214754ca32e118d2a04c72c376      11004  assets/js/noodkaart.js.br
+4f306aa2a3e53b7d5ad3eb0d27ef226d25e9baf2bd6c4f742a28f3a16b33f920      12167  assets/js/noodkaart.js.gz
 e1490d037d7e81bf4db5396ba043004eaec25ae106e7df9e1d86361a914961ba      41976  assets/js/ov.js
 602f1df09defb1ebdb446c898afcd2a102803f835c9e95dcc7f91ea8dddfd3f6      11978  assets/js/ov.js.br
 bc919dcd72c152818846a7370e70b23aac627bbb92a4973ae947438dd6555b49      12978  assets/js/ov.js.gz
@@ -109,18 +109,18 @@ c2d12225dda95e158bc109d3163ab12fc3a2d99e1751a6b34eaebadc2336e2a2       4696  ass
 2dd11ea01cf1c9ee3aad7fd9f97bfd7e0d6476d2ecceee7fbe81995806fa6673      21393  assets/js/tijdvenster.js
 e11c155161708ddf8bec489ec9f01cb77df72e16311682ef2559c36f53fd85c2       7091  assets/js/tijdvenster.js.br
 a7330582d68bba160a5ca5a6688d87221fc124a063b4f3d41e62875f71cd90e5       7626  assets/js/tijdvenster.js.gz
-7c5c2453e235569c7b3494f909a9007024bcc91b93f414ed7ee5bf4fabffeb0c       7725  assets/js/toegang.js
-5561306ce455d6bf31b5a23bda7188bb9754e797c141b2085ad46be2aae44d14       2924  assets/js/toegang.js.br
-4ab801095eb15cd28e4cedcf3cc26e3ee433e034b0a791bb1bc3af70a3e57669       3234  assets/js/toegang.js.gz
+3790b05cf4c48b6b60b9b0122a74f1821b7102f30d1a5210c0dfa525c3a4d279       7725  assets/js/toegang.js
+5d42466f075d2d0466d35f4d5ee1f677788c0283822389f4c02779056d8af191       2928  assets/js/toegang.js.br
+4ab36c76dd228c4713551ca91b5052b1fce5397373b56fd6d3feb50cb481da13       3234  assets/js/toegang.js.gz
 71f5861d0cab4561615eea0c9d8a0535cfa7de21603802513ef7f3934e858bd6     240641  assets/js/ui.js
 a61f175a46142b6f649e1e178e299ea23380f16e70b0e28bd8728816eb9caf29      59467  assets/js/ui.js.br
 0d7eb7c8afed2b032729d9d93ee882c62868dd364cd19bab43207a1476045444      69987  assets/js/ui.js.gz
 3b3536703a82c609ee3c026b9263e2957fea977d72d0b43b4c1f2fdfc17c3865       9052  assets/js/vector-worker.js
 62aed06fd920cff6e2f97f5f2c2e64c4cce221698c113f49bee0ff846af05e6e       3147  assets/js/vector-worker.js.br
 119a280168850359f0b6a8e0ec59e2a13c93c311f8153e578dd50e31baa153f0       3428  assets/js/vector-worker.js.gz
-fb32d9cc4cbfcb87268c807ad349faa6d257dce302a1e4139522d4678be9d2a3       9756  assets/js/vector.js
-4af4e71059e0dca693c94cf0c669764666cbca0aac13af4d3dafa5d8693b739a       3602  assets/js/vector.js.br
-ba9caa3a3824707c831a6d0df7dee3b8584f8aff15286ac1c941bc0b56bf8d5d       3927  assets/js/vector.js.gz
+d063cff39626b12291922fccd5d3e7ec2f959e83a4b8f63c7cf2cec2eded95a6       9756  assets/js/vector.js
+8d0268a4356d27def361fbbde9f00a2f2f91046098cca612080bc771ffc4afd7       3605  assets/js/vector.js.br
+063e028e004ba00969392b6bddaa2da8986589998101c9b3c0ea972938085c9e       3927  assets/js/vector.js.gz
 df64e150f4ec2492b68a333929aed2aef596c0a8fa695c3720d90a26a3885d75      21974  assets/js/vertraging.js
 77197f6bc439d6988968ece1ee6ecf7a044ef211f501757cb0dc66028884f09b       7278  assets/js/vertraging.js.br
 75b2f1b49c94a689495472488491fe405901acdd456854cfca20c310b7fd21a7       7871  assets/js/vertraging.js.gz
@@ -175,12 +175,12 @@ b2159c2a0f8726a90509dfe1e54e041660a2977254481026e440ba9603f19883        170  gly
 7eb6fb16796cd178c4c10de853294c152cd339acec3c33a2094e851af43bcc6a        128  glyphs/Noto Sans Regular/8704-8959.pbf.br
 cfa65770aba55d3a7cbaf752ed35133ac34fa6eba524711bdc32b48cccb7c8df        126  glyphs/Noto Sans Regular/8704-8959.pbf.gz
 8cb8b4c5f441dddbdf99baf51eb3458ab4e04579b9a2af80f099aec33630c06e       5117  glyphs/index.json
-150d607f83da01fc53b34adb15fad972a9b2482bef42ce2633e9c0b27db365c1       5176  index.html
-430dcdb317201a38ec447261f8a43a2efdc8128ccd6d8c7822d1eb36e80e42aa       1996  index.html.br
-bc3d03e21f4564f384e256a52bdee0caa726b710cf6b581846bc8383e8a276a1       2322  index.html.gz
-3b176a0a69637841fee9cd8042752a53a2715f2991e052e5108d526c90dc991c      53107  instellingen.json
-f65758165f3a869ef83b16c5e1021914657b1e752f78af9e0e2d047efb558078      16303  instellingen.json.br
-6405c010af4225cfc8ad2f0f9e7d3ebced4c10065140af1f85c051d0cc9245f7      17933  instellingen.json.gz
+275a9594a87aa98f5cc65d2dfd509fd449559cb4754c64ef7eeff339020c20f9       5266  index.html
+fc118b8eabb53c298e2ffff35c9d9dcecb4ef4e602818ad3e1c98c4160f46e11       2007  index.html.br
+1048edaedec0e1d7a646f96516bca9c7c9b570295f4b57815016e8240af94ede       2335  index.html.gz
+4cba98251e0cd7f8660da58aa3b9b64fe54a75ec03091015bdcaf63ccfe6f2a5      53107  instellingen.json
+7dc40000f90a6846be91077a1b63a691ae72da1ce4ccf33950d7f5f0d005fb30      16294  instellingen.json.br
+17d5e9e5a9a4b04dc803505a59a9a65c149324b585c9c6ced7dca984d6ce8f1b      17932  instellingen.json.gz
 8ae77c6ec0d2591ab4ba5d10575e056d048f93470abdee73ac19fb52e4fb54d8       5568  sw.js
 72225aa2a156a20959443a9249457d2d8f9e246cc98cc7676ae10d4d63d93141       2329  sw.js.br
 60800b39d5d5e04412e5369a6906984877ce0a9c308e4676ffa651aca66e3ac1       2518  sw.js.gz
