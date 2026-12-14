@@ -1,9 +1,9 @@
 {
   "$comment": "Integriteitsmanifest van tijdafstand.nl. Gegenereerd door tools/integriteit.py; niet met de hand wijzigen. Dit bestand hoort uit de git-repository te komen, niet van de server die ermee gecontroleerd wordt. Wat het wel en niet bewijst: docs/INTEGRITEIT.md.",
-  "appHash": "7af958be8a6c1868228108d05a46ec5da01df7bec4325c8235e954fb51cb4cfb",
-  "appBuildId": "20261214T1650Z-7af958be",
+  "appHash": "8c1c8b6ce7ccc50f84848ed33e196f20495fb14b0517db08ae26bfa9cded6b47",
+  "appBuildId": "20261214T1655Z-8c1c8b6c",
   "buildId": "20260827T2201Z-420e4f95",
-  "opgesteld": "2026-12-14T16:50:36Z",
+  "opgesteld": "2026-12-14T16:55:07Z",
   "site": "https://www.tijdafstand.nl",
   "generator": "tools/integriteit.py",
   "varianten": {
@@ -24,12 +24,12 @@
       "sha256": "52f25cc97ec1ca67049adcf6ce19acaf6ce7a05aad50d7c7bc6931f196e152bb"
     },
     "assets/js/app.js.br": {
-      "bytes": 65576,
-      "sha256": "566eab153360912695d46bffe0d38e8a6a85a24728a1e425e3c35e96ff577434"
+      "bytes": 65635,
+      "sha256": "a6c2f2905f556cceabd3e0dbf1cd7f416ab2580c1aefd1aae0484fa5bcedeea0"
     },
     "assets/js/app.js.gz": {
-      "bytes": 78018,
-      "sha256": "6a3c792edb2192df7b49bab221a4389fef54b41a90b337ba1f776927d3e01fc4"
+      "bytes": 78019,
+      "sha256": "c918f800fb4716f6889074508d094be80e2ccae528ed54aeace56b533f5da9fa"
     },
     "assets/js/bezoek.js.br": {
       "bytes": 1805,
@@ -56,12 +56,12 @@
       "sha256": "401fc5c63e2a0d6dcde66fc50f528ac52a63fca1a7653b38aa18a33c329b444c"
     },
     "assets/js/engine.js.br": {
-      "bytes": 46901,
-      "sha256": "f4d15123f2ff7240b53443b4407125349f62a242535b2816fcd036a06a2c1540"
+      "bytes": 46904,
+      "sha256": "7f0fcc2f926dfd8aa418998fbd871aac827c528bb08122da2ad198d6579eaed3"
     },
     "assets/js/engine.js.gz": {
-      "bytes": 54625,
-      "sha256": "d7f599172b05392f93c57049402191aee4f6e9332848113d4976c59ae7fdf992"
+      "bytes": 54624,
+      "sha256": "a113e0a09f5ff14beecad1452690bba2cb60d619657ebdc93ae93a8a22b7780c"
     },
     "assets/js/format.js.br": {
       "bytes": 5110,
@@ -112,28 +112,28 @@
       "sha256": "53dba6e0ec5bddf3ee9e4beca39cf2143e43e7c973f303cd2d3732f94f735da8"
     },
     "assets/js/map.js.br": {
-      "bytes": 76400,
-      "sha256": "9a59fd8241fbe795e95474a9943f3e7b9434a3387822b179ea055dbbded1c75d"
+      "bytes": 76292,
+      "sha256": "c10fd9898c8bf4fd6328150fc4dc1dd89e16c7bfc61d53a02228e23dbbd21a5e"
     },
     "assets/js/map.js.gz": {
-      "bytes": 91057,
-      "sha256": "a32852b289aca5c2351b3c58008cfa168ffca0add90167fe3ce0c65023d16920"
+      "bytes": 90922,
+      "sha256": "7c7efe9e19a2fdb9393158a3f3b8cd924a23855199d37e4606ead142be3b828d"
     },
     "assets/js/markeringen.js.br": {
-      "bytes": 8393,
-      "sha256": "4b48c1836403d8442cda217b15f4bfb51080c895591075860da21463536584d7"
+      "bytes": 8394,
+      "sha256": "8cfe832ef57f757e86858f28fbfc4fad00662d25b69297ad863a739c1895a3a7"
     },
     "assets/js/markeringen.js.gz": {
-      "bytes": 9212,
-      "sha256": "8f5838076937d0a07bf48d27e7b8ea101c0f907617809fb04db4a25bf98357de"
+      "bytes": 9211,
+      "sha256": "41b92d8cfccd389d3eb214b76e6c5ff8ea9a022b1db7078f565417d07ef7c0ab"
     },
     "assets/js/noodkaart.js.br": {
-      "bytes": 11068,
-      "sha256": "941347bfa3c1e2dd2eb5d2040e30832ea9dd8e173b73a9a7ae27ba58b354c6f1"
+      "bytes": 11109,
+      "sha256": "e1ca49ff2afd295226ac429db8b288cb3e52a6fbf0edf850569aaff5f10b7f15"
     },
     "assets/js/noodkaart.js.gz": {
-      "bytes": 12256,
-      "sha256": "f5ce2c331afed398a4c830ad90193ef240fa6038bbcbc0771e9126db6ceabaed"
+      "bytes": 12257,
+      "sha256": "d86231710f85d5b9b482284326e4612f969650da4f5ef030df6a48bccb656d33"
     },
     "assets/js/ov.js.br": {
       "bytes": 11978,
@@ -200,20 +200,20 @@
       "sha256": "a7330582d68bba160a5ca5a6688d87221fc124a063b4f3d41e62875f71cd90e5"
     },
     "assets/js/toegang.js.br": {
-      "bytes": 2937,
-      "sha256": "f4853c47eb87bf17968d9f169a9dccda30eec7c4b706d4e7476fe9c6403e7922"
+      "bytes": 2936,
+      "sha256": "f74d8f7b430b1757c05a81a711f0e04da28a72c031d6880a7f670ecd2ee46348"
     },
     "assets/js/toegang.js.gz": {
       "bytes": 3242,
-      "sha256": "62b28f7a1420379ba9675e8cab7ea4ee6aaee8d3241dd7ae3644e8b7760887d9"
+      "sha256": "34b07413c210ebce125fba92c15956f3a85a6168947b5b18abfb94c0b1ece32d"
     },
     "assets/js/ui.js.br": {
-      "bytes": 61465,
-      "sha256": "9b86c12b6a104b43a32e7de9aa2b9cda4f77bded827ac8e5b090253bc71ffe3a"
+      "bytes": 61447,
+      "sha256": "03f9e2539766bd4e666adcfc0e4d903376b2a344f56883778aec03dd06a664a7"
     },
     "assets/js/ui.js.gz": {
       "bytes": 72431,
-      "sha256": "963569664988c8cc9d7ffa470e63eedd6341107bad19e2de2af79c9e3564598b"
+      "sha256": "a828fa807f0bc542f942fe52fc8aaf762af79f7932f97b6f11534dd260338b72"
     },
     "assets/js/vector-worker.js.br": {
       "bytes": 3147,
@@ -224,12 +224,12 @@
       "sha256": "119a280168850359f0b6a8e0ec59e2a13c93c311f8153e578dd50e31baa153f0"
     },
     "assets/js/vector.js.br": {
-      "bytes": 3617,
-      "sha256": "08a6259b10d72f68282e8a7a141568e8d847b41ae578b5b88837a19e41cea369"
+      "bytes": 3606,
+      "sha256": "a981d8f1fb09fec91016e3d1cc1c7b82b920d6efdff591b74856b43e47238fca"
     },
     "assets/js/vector.js.gz": {
       "bytes": 3925,
-      "sha256": "225bd0a9d7aa7b2d5c1f117a0fd2ba7f5182363e808c20f3ab2ea929c3815a0b"
+      "sha256": "f6f0b85cd4cf36aaa280eb31f27d9f9b38e9038cbed9898068fe540904e89302"
     },
     "assets/js/vertraging.js.br": {
       "bytes": 7278,
@@ -352,20 +352,20 @@
       "sha256": "cfa65770aba55d3a7cbaf752ed35133ac34fa6eba524711bdc32b48cccb7c8df"
     },
     "index.html.br": {
-      "bytes": 2282,
-      "sha256": "48e189076d15f35da9998a2056de5269357346691e49a44d016558822368f639"
+      "bytes": 2275,
+      "sha256": "b347ef78c5218f3e3f9f4c84e33360b4404e13ffd85c8526d0201455de109897"
     },
     "index.html.gz": {
-      "bytes": 2641,
-      "sha256": "b990a065b39288c13e232a4e987ae683b4e0b6f2e97602810cb77da457d519f8"
+      "bytes": 2640,
+      "sha256": "27b685a0d7d404f69da6424a4c12a9d50e0916347a8894e1c52d1fdef9d58bb8"
     },
     "instellingen.json.br": {
-      "bytes": 16291,
-      "sha256": "fef456f68ae937e6cb9b1700fe5a5d724ab08489b3b6597d82b60b9b909620b1"
+      "bytes": 16294,
+      "sha256": "6ececd8f7a60346abceb5d5ee78b45a44f5bb0a2d6db86b38e45ed7b28f2b196"
     },
     "instellingen.json.gz": {
-      "bytes": 17930,
-      "sha256": "11665cc208d93d076eee06ac3447ed83054805bb6357795b72ec48789d3c7c42"
+      "bytes": 17931,
+      "sha256": "29b3c5f656fb007a053378da897fa4981d7b7e92df6833ee23a7a5771e47c37c"
     },
     "sw.js.br": {
       "bytes": 2329,
@@ -377,6 +377,69 @@
     }
   },
   "builds": [
+    {
+      "appBuildId": "20261214T1655Z-8c1c8b6c",
+      "buildId": "20260827T2201Z-420e4f95",
+      "opgesteld": "2026-12-14T16:55:07Z",
+      "appHash": "8c1c8b6ce7ccc50f84848ed33e196f20495fb14b0517db08ae26bfa9cded6b47",
+      "bestanden": {
+        "assets/css/app.css": "0fa47a032e01cf52d5845a5ffc7ac7ec813ff6dd1af71a0a5dc5e0301257f322",
+        "assets/js/akkoord.js": "7875d847311d2fe332d1b2bcf81655d40f8f64a23528c5cf52bd7316cdf1cddf",
+        "assets/js/app.js": "d2bff2f9859654caf4af459ce381bd5f124472c6caf07554c3e9d9b92b29c1de",
+        "assets/js/bezoek.js": "66dcf534e5b3f1cf7b1d8eea1ac6714e9c80a2124fb37f887f74ae613f5e9334",
+        "assets/js/cells.js": "64306c368b334f25c03eb55971b1cd15ca32c9be211c23295e307cd210f7274f",
+        "assets/js/deel.js": "ee17ef14cba9bdeab8df04591676bd54b967256b1de325bb07262edf6033ca5d",
+        "assets/js/engine.js": "db15ed3b634ec232c2955d90585506c1e35aac48cb2113e94ef5e4ae4e301156",
+        "assets/js/format.js": "d8974abcfbe4372b8b4941aa43407a4fac4e5fbc8912edfeed3cbf31efee5419",
+        "assets/js/geoworker.js": "546e5040edef751eab5b8c41fc57b117c9fb2792d4d3cdd5b34085eee884de10",
+        "assets/js/grid.js": "603b080f2c0cfd2ce6b6f76be3e13730452b7768a032f2e46eb71defbb7101f4",
+        "assets/js/integriteit.js": "35fa981adf45abeb25d92fccfda9bcd09048c4845f6040c63f62b5336ad40254",
+        "assets/js/isochrone.js": "51ffad9a7377b18b7da90fb51d97818616af7e9d0bd87fb2d2e9500cecba1bc1",
+        "assets/js/live.js": "391c11e101db5d13919307d6c6af8b55354047319b169386d6b39b812029a8e8",
+        "assets/js/map.js": "728ee8f922b572417ad139b421a7d820829ea040e0485d0fc2c0d481008eea14",
+        "assets/js/markeringen.js": "cf3cce5487b896d835638d89722dacd4025a4632108faeb2253fdcf5d7ced64f",
+        "assets/js/noodkaart.js": "6c2d6205fb6354a8b69b96be4508a4ad11cda6327b443b731017545c41a980f7",
+        "assets/js/ov.js": "e1490d037d7e81bf4db5396ba043004eaec25ae106e7df9e1d86361a914961ba",
+        "assets/js/rijgen.js": "fd6634a2a7ca1283a27f24ba568bb3066634affd5e232da6bd411c888f4c9fb9",
+        "assets/js/route.js": "a9f0f3a4bd62082503af3d7f2589abd7846d7b77158d8494702cbf6f61ffe600",
+        "assets/js/router.js": "70559ad1b1b988f22d3f878bbcda24343c618e69dc607d80ae6df9a3d7d867fd",
+        "assets/js/search.js": "90dbcdc9384f3d10d139705cafc47f34c54fa62188d961cb4eac0ee88e990363",
+        "assets/js/snap.js": "223f30a44872dd42c0bfef3dc0536bc2dd42fc770776c4da52eca30065fa1a32",
+        "assets/js/spits.js": "c2d12225dda95e158bc109d3163ab12fc3a2d99e1751a6b34eaebadc2336e2a2",
+        "assets/js/tijdvenster.js": "2dd11ea01cf1c9ee3aad7fd9f97bfd7e0d6476d2ecceee7fbe81995806fa6673",
+        "assets/js/toegang.js": "feec22a945e9256f5f04b30986796a585ce72ac5478ab5afd59d75829687ff52",
+        "assets/js/ui.js": "dc95f0008944066bba39e36434ae6ff3eea80adce39d5663dadd804f372751c0",
+        "assets/js/vector-worker.js": "3b3536703a82c609ee3c026b9263e2957fea977d72d0b43b4c1f2fdfc17c3865",
+        "assets/js/vector.js": "a52dbd960abaa14533207317d2bbc32d7cb1734aaa343f535a48774b99f393a1",
+        "assets/js/vertraging.js": "df64e150f4ec2492b68a333929aed2aef596c0a8fa695c3720d90a26a3885d75",
+        "assets/vendor/leaflet-LICENSE.txt": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb",
+        "assets/vendor/leaflet.css": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6",
+        "assets/vendor/leaflet.js": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a",
+        "assets/vendor/maplibre-gl.css": "792ac997dcf6ae6f643eb4e2dee4630c85e7056526bd8fb85ffe83c67d6c41b4",
+        "assets/vendor/maplibre-gl.js": "07e6ca71a5b6d835a7c3803fb484f0a6e5f0dcbfa131407666edb9e9316564f9",
+        "assets/vendor/pmtiles.js": "afc49d216fd24c0a3c0ff3cd2e0c62d6cdaf062854c3dced778dcab168824f79",
+        "glyphs/Noto Sans Bold/0-255.pbf": "38ee0df4ff8f05f26979488b453fa7f565417f7b44773002edb9d0a1d33c5c6c",
+        "glyphs/Noto Sans Bold/11008-11263.pbf": "177e087adb2c5acf38f8caaa038652aed67f63af875834e0e5c2dc21140e9928",
+        "glyphs/Noto Sans Bold/256-511.pbf": "faad73a1d184a3852cd5eeebcb8f6b1752778607c773fecd7c0d1ab5d6a2409f",
+        "glyphs/Noto Sans Bold/512-767.pbf": "bb280467015b6f57ba958314ec055ea66f055575fe4bf3651a053c46522de945",
+        "glyphs/Noto Sans Bold/768-1023.pbf": "6cbd29613d82538a09eebf960f2ae2ba095aea1cd6f0a88e9c88c2bee166a0cc",
+        "glyphs/Noto Sans Bold/8192-8447.pbf": "cc85538ac0447c3255c44135e427bff057ff7717199fb52c78f28e695b1e2e91",
+        "glyphs/Noto Sans Bold/8448-8703.pbf": "62c78e8ffd31397a677d9ca90e7070a0e296a461b9de21c4e40256da0f0aee73",
+        "glyphs/Noto Sans Bold/8704-8959.pbf": "03e5b69dbc182791314d4863813760f34be732ca1e653aea99e9e6ec123efd7a",
+        "glyphs/Noto Sans Regular/0-255.pbf": "a98f6346ff8dfaa2fd426b0fb2ec28342eeafa9b5d8e7b037ac44bf925fe6db1",
+        "glyphs/Noto Sans Regular/11008-11263.pbf": "5a4719f2905f11f21a197a2001fb9f8686904d4c5c5c8c7e3c7409cefaf040b7",
+        "glyphs/Noto Sans Regular/256-511.pbf": "a162d730cebdef9efa7eaeec1a71ce030a6b8255ad1d11c5d7a8e2c49a1d3eeb",
+        "glyphs/Noto Sans Regular/512-767.pbf": "01945e3e2c6505140af8f7d73867dce8e4e1d94987d7d90e007ac7228390bc16",
+        "glyphs/Noto Sans Regular/768-1023.pbf": "c024b13bf7cac049fb9796ece5f1f743477406680939a98d4dce2a84e6c30f4d",
+        "glyphs/Noto Sans Regular/8192-8447.pbf": "b52e38767522d08f556f8213ed53f6cd61a49d66e3d480b79e97160fb73ea47f",
+        "glyphs/Noto Sans Regular/8448-8703.pbf": "a53bd2bae26b68a0b272328a18d0387da56879975213257e8ab9fedfa77634c1",
+        "glyphs/Noto Sans Regular/8704-8959.pbf": "b2159c2a0f8726a90509dfe1e54e041660a2977254481026e440ba9603f19883",
+        "glyphs/index.json": "8cb8b4c5f441dddbdf99baf51eb3458ab4e04579b9a2af80f099aec33630c06e",
+        "index.html": "3a5a182e29dd5b4cad65271118aa6905c25eec4a2e67b4b50bb8da3d9fbfa1d4",
+        "instellingen.json": "b36579e4e07cf6c572aa29678f3264f42780af8cdbc69fc9db11da8e886089f6",
+        "sw.js": "8ae77c6ec0d2591ab4ba5d10575e056d048f93470abdee73ac19fb52e4fb54d8"
+      }
+    },
     {
       "appBuildId": "20261214T1650Z-7af958be",
       "buildId": "20260827T2201Z-420e4f95",
@@ -563,69 +626,6 @@
         "glyphs/index.json": "8cb8b4c5f441dddbdf99baf51eb3458ab4e04579b9a2af80f099aec33630c06e",
         "index.html": "5d2b8676dd80642eacb9c9dbb6f8fe0ff36f5d34b8eb46380714c003660704b3",
         "instellingen.json": "bebf176cf91b17dece9111404dc52d1ad827c30097fee109ed14845298e00969",
-        "sw.js": "8ae77c6ec0d2591ab4ba5d10575e056d048f93470abdee73ac19fb52e4fb54d8"
-      }
-    },
-    {
-      "appBuildId": "20261214T1617Z-4df8c0f0",
-      "buildId": "20260827T2201Z-420e4f95",
-      "opgesteld": "2026-12-14T16:17:31Z",
-      "appHash": "4df8c0f031d5124eb1c760a94d0469b49352c58e89a607399739c1a3818c4494",
-      "bestanden": {
-        "assets/css/app.css": "d2e0d93ebd76a7b6c23af050c6bfe6c70654051342372daa1b9e95c5f92c7816",
-        "assets/js/akkoord.js": "8333e3d2d608b6294bb2207605173d8d238f51bc7167930c31738e3c9e6a0e3a",
-        "assets/js/app.js": "24931eb13c2ab68e4ed3ad0a2036a923b61c3e9e980a9a0ffd69761a011eac92",
-        "assets/js/bezoek.js": "66dcf534e5b3f1cf7b1d8eea1ac6714e9c80a2124fb37f887f74ae613f5e9334",
-        "assets/js/cells.js": "64306c368b334f25c03eb55971b1cd15ca32c9be211c23295e307cd210f7274f",
-        "assets/js/deel.js": "8b5baa614e95531abb6cfa24f64157299d9ab41f7090ee7e7136a74b6f84a6fb",
-        "assets/js/engine.js": "058de3951a44de92e357c971cd5fadde941fa51a70c34baf1bb2d9d583ae9d4a",
-        "assets/js/format.js": "d8974abcfbe4372b8b4941aa43407a4fac4e5fbc8912edfeed3cbf31efee5419",
-        "assets/js/geoworker.js": "546e5040edef751eab5b8c41fc57b117c9fb2792d4d3cdd5b34085eee884de10",
-        "assets/js/grid.js": "603b080f2c0cfd2ce6b6f76be3e13730452b7768a032f2e46eb71defbb7101f4",
-        "assets/js/integriteit.js": "35fa981adf45abeb25d92fccfda9bcd09048c4845f6040c63f62b5336ad40254",
-        "assets/js/isochrone.js": "51ffad9a7377b18b7da90fb51d97818616af7e9d0bd87fb2d2e9500cecba1bc1",
-        "assets/js/live.js": "391c11e101db5d13919307d6c6af8b55354047319b169386d6b39b812029a8e8",
-        "assets/js/map.js": "3c775f48c8f6317841e303c337c1f851ff7e08b3b59bb5bda66aa065d00265d6",
-        "assets/js/markeringen.js": "ce605316cc0cee70fb44ebaec8a58cc771986eb3f60653b93f43e3f58553c1b1",
-        "assets/js/noodkaart.js": "0bc177fb6ed77633b3a5f138fc83829d22c6250f08677e7c9faac0668049921b",
-        "assets/js/ov.js": "e1490d037d7e81bf4db5396ba043004eaec25ae106e7df9e1d86361a914961ba",
-        "assets/js/rijgen.js": "fd6634a2a7ca1283a27f24ba568bb3066634affd5e232da6bd411c888f4c9fb9",
-        "assets/js/route.js": "a9f0f3a4bd62082503af3d7f2589abd7846d7b77158d8494702cbf6f61ffe600",
-        "assets/js/router.js": "70559ad1b1b988f22d3f878bbcda24343c618e69dc607d80ae6df9a3d7d867fd",
-        "assets/js/search.js": "90dbcdc9384f3d10d139705cafc47f34c54fa62188d961cb4eac0ee88e990363",
-        "assets/js/snap.js": "223f30a44872dd42c0bfef3dc0536bc2dd42fc770776c4da52eca30065fa1a32",
-        "assets/js/spits.js": "c2d12225dda95e158bc109d3163ab12fc3a2d99e1751a6b34eaebadc2336e2a2",
-        "assets/js/tijdvenster.js": "2dd11ea01cf1c9ee3aad7fd9f97bfd7e0d6476d2ecceee7fbe81995806fa6673",
-        "assets/js/toegang.js": "2cd810e6fb7299a6777fbcfa4728ad3a266fbabd808ad1e8887d4d95932abb67",
-        "assets/js/ui.js": "61e6dcf1007c7dd1c0ad07f919da3734c6779ca1c2eb57395951f83b3426ad22",
-        "assets/js/vector-worker.js": "3b3536703a82c609ee3c026b9263e2957fea977d72d0b43b4c1f2fdfc17c3865",
-        "assets/js/vector.js": "08f9bd58d0aef4a4a54611c502abf0b3a3453d50f39a9e5e124c2628e683b2c5",
-        "assets/js/vertraging.js": "df64e150f4ec2492b68a333929aed2aef596c0a8fa695c3720d90a26a3885d75",
-        "assets/vendor/leaflet-LICENSE.txt": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb",
-        "assets/vendor/leaflet.css": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6",
-        "assets/vendor/leaflet.js": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a",
-        "assets/vendor/maplibre-gl.css": "792ac997dcf6ae6f643eb4e2dee4630c85e7056526bd8fb85ffe83c67d6c41b4",
-        "assets/vendor/maplibre-gl.js": "07e6ca71a5b6d835a7c3803fb484f0a6e5f0dcbfa131407666edb9e9316564f9",
-        "assets/vendor/pmtiles.js": "afc49d216fd24c0a3c0ff3cd2e0c62d6cdaf062854c3dced778dcab168824f79",
-        "glyphs/Noto Sans Bold/0-255.pbf": "38ee0df4ff8f05f26979488b453fa7f565417f7b44773002edb9d0a1d33c5c6c",
-        "glyphs/Noto Sans Bold/11008-11263.pbf": "177e087adb2c5acf38f8caaa038652aed67f63af875834e0e5c2dc21140e9928",
-        "glyphs/Noto Sans Bold/256-511.pbf": "faad73a1d184a3852cd5eeebcb8f6b1752778607c773fecd7c0d1ab5d6a2409f",
-        "glyphs/Noto Sans Bold/512-767.pbf": "bb280467015b6f57ba958314ec055ea66f055575fe4bf3651a053c46522de945",
-        "glyphs/Noto Sans Bold/768-1023.pbf": "6cbd29613d82538a09eebf960f2ae2ba095aea1cd6f0a88e9c88c2bee166a0cc",
-        "glyphs/Noto Sans Bold/8192-8447.pbf": "cc85538ac0447c3255c44135e427bff057ff7717199fb52c78f28e695b1e2e91",
-        "glyphs/Noto Sans Bold/8448-8703.pbf": "62c78e8ffd31397a677d9ca90e7070a0e296a461b9de21c4e40256da0f0aee73",
-        "glyphs/Noto Sans Bold/8704-8959.pbf": "03e5b69dbc182791314d4863813760f34be732ca1e653aea99e9e6ec123efd7a",
-        "glyphs/Noto Sans Regular/0-255.pbf": "a98f6346ff8dfaa2fd426b0fb2ec28342eeafa9b5d8e7b037ac44bf925fe6db1",
-        "glyphs/Noto Sans Regular/11008-11263.pbf": "5a4719f2905f11f21a197a2001fb9f8686904d4c5c5c8c7e3c7409cefaf040b7",
-        "glyphs/Noto Sans Regular/256-511.pbf": "a162d730cebdef9efa7eaeec1a71ce030a6b8255ad1d11c5d7a8e2c49a1d3eeb",
-        "glyphs/Noto Sans Regular/512-767.pbf": "01945e3e2c6505140af8f7d73867dce8e4e1d94987d7d90e007ac7228390bc16",
-        "glyphs/Noto Sans Regular/768-1023.pbf": "c024b13bf7cac049fb9796ece5f1f743477406680939a98d4dce2a84e6c30f4d",
-        "glyphs/Noto Sans Regular/8192-8447.pbf": "b52e38767522d08f556f8213ed53f6cd61a49d66e3d480b79e97160fb73ea47f",
-        "glyphs/Noto Sans Regular/8448-8703.pbf": "a53bd2bae26b68a0b272328a18d0387da56879975213257e8ab9fedfa77634c1",
-        "glyphs/Noto Sans Regular/8704-8959.pbf": "b2159c2a0f8726a90509dfe1e54e041660a2977254481026e440ba9603f19883",
-        "glyphs/index.json": "8cb8b4c5f441dddbdf99baf51eb3458ab4e04579b9a2af80f099aec33630c06e",
-        "index.html": "d00192d9ff3a57bb1f66fdb69f8d196c86784c1ff02644cb3669bc6c9b88340f",
-        "instellingen.json": "ed7423ec0fd3c6f09558ff80a85a9c5f630fb11ce83b9ff0a855f08db1062f00",
         "sw.js": "8ae77c6ec0d2591ab4ba5d10575e056d048f93470abdee73ac19fb52e4fb54d8"
       }
     }
