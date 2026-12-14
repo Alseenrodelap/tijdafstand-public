@@ -27,12 +27,12 @@
 # controle die in de app zelf draait. Daarin staan de originelen (dat zijn de
 # bytes die fetch() teruggeeft) en de .br/.gz apart onder "varianten".
 #
-# appHash    f1cd27515b8de698e008c0f0894de2ce5d55c5e5f5177b92af07fd42d3942f48
-# appBuildId 20261214T0908Z-f1cd2751
+# appHash    0738a6512827aa5c838468c724526533fda5ffb654127753961ec944a9e72576
+# appBuildId 20261214T0910Z-0738a651
 # buildId    20260827T2201Z-420e4f95
-# opgesteld  2026-12-14T09:08:27Z
+# opgesteld  2026-12-14T09:10:02Z
 # bestanden  144
-# bytes      5375002
+# bytes      5374996
 # site       https://www.tijdafstand.nl
 # generator  tools/integriteit.py
 #
@@ -175,9 +175,9 @@ cfa65770aba55d3a7cbaf752ed35133ac34fa6eba524711bdc32b48cccb7c8df        126  gly
 6f155f86088017b44ebefe40550bf3353b506940d734b70823c0a9377de15f20       4792  index.html
 516e44af8b9bc6c1422c790e74a9416ce7e1b103af3b7b72754442895f58c78b       2031  index.html.br
 10dfc98fdda4e619258a40d1eaefea9d507d2483a8b6b814e4d5e4d7311a2d30       2296  index.html.gz
-3bae40e37e5095d47b5d9e52278aafa3453283de9e8b099f2ff84ae4fdd7007b      59574  instellingen.json
-8d3d4e588d28823794ef1e2937eb8b282eaf19437bcbbac7330ec1cd373727fe      17985  instellingen.json.br
-032c819d2a55919af4dfb6155ae0b9a8f51e306ab58fa44214bd3c9a7ac2e8b7      19873  instellingen.json.gz
+b6897717e579a3bcfc4f84c70892a4714fd4b274434e2ac3b99ed8218d467172      59572  instellingen.json
+2791bb8762cf7c529ddab363183483ea4d1083dd996bbc80c34eef310f310448      17980  instellingen.json.br
+8af8cff0ab1a25fa9ef319ca0491a6b095a63193386b7a909568a661d9207370      19874  instellingen.json.gz
 8ae77c6ec0d2591ab4ba5d10575e056d048f93470abdee73ac19fb52e4fb54d8       5568  sw.js
 72225aa2a156a20959443a9249457d2d8f9e246cc98cc7676ae10d4d63d93141       2329  sw.js.br
 60800b39d5d5e04412e5369a6906984877ce0a9c308e4676ffa651aca66e3ac1       2518  sw.js.gz
